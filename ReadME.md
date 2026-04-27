@@ -61,7 +61,9 @@ Explanation:
   - Optimizer: Adam   
 
 - Training Graphs:
-  - Accuracy vs Epoch  
+  - Accuracy vs Epoch
+  - <img width="816" height="544" alt="image" src="https://github.com/user-attachments/assets/6f3b083d-b156-49a2-b9ce-fbb881cf3159" />
+
 
 
 6. Results / Output
