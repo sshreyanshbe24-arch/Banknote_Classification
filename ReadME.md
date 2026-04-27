@@ -98,3 +98,22 @@ ssh username@jetson_ip
 #file transfer from PC to Jetson
 
 scp -r project_folder username@jetson_ip:/home/username/
+
+
+#localhost:8888
+
+ssh -L 8888:localhost:8888 nvidia@192.168.1.10
+
+
+#to run python file
+
+python main.py
+
+
+#basic jetson commands
+
+ls          # list files
+cd folder   # change directory
+pwd         # current path
+mkdir name  # create folder
+rm file     # delete file
